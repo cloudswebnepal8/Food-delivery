@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaegar Resto Clone</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+
+  <div class="container">
+
+    <div class="sidebar">
+
+      <div class="logo">
+        <i class="fa-solid fa-store"></i>
+      </div>
+
+      <div class="nav-icon active" data-page="home">
+        <i class="fa-solid fa-house"></i>
+      </div>
+
+      <div class="nav-icon" data-page="discount">
+        <i class="fa-solid fa-tag"></i>
+      </div>
+
+      <div class="nav-icon" data-page="dashboard">
+        <i class="fa-solid fa-chart-pie"></i>
+      </div>
+
+      <div class="nav-icon" data-page="messages">
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+
+      <div class="nav-icon" data-page="notifications">
+        <i class="fa-regular fa-bell"></i>
+      </div>
+
+      <div class="nav-icon" data-page="settings">
+        <i class="fa-solid fa-gear"></i>
+      </div>
+
+    </div>
+
+    <div class="page active" id="page-home">
+
+      <div class="main">
+
+        <div class="top">
+          <div class="title">
+            <h1>Jaegar Resto</h1>
+            <p>Monday, 18 May 2026</p>
+          </div>
+
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search for food, coffee, etc.." />
+          </div>
+        </div>
+
+        <div class="menu-tabs">
+          <div class="active">Hot Dishes</div>
+          <div>Cold Dishes</div>
+          <div>Soup</div>
+          <div>Grill</div>
+          <div>Appetizer</div>
+          <div>Dessert</div>
+        </div>
+
+        <div class="dish-header">
+          <h2>Choose Dishes</h2>
+          <select class="dropdown">
+            <option>Dine In</option>
+            <option>Delivery</option>
+          </select>
+        </div>
+
+        <div class="cards">
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=600" alt="" /> 
+            <h3>Spicy seasoned seafood noodles</h3>
+            <div class="price">$ 2.29</div>
+            <div class="available">20 Bowls available</div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=600" alt="" />
+            <h3>Salted Pasta with mushroom sauce</h3>
+            <div class="price">$ 2.69</div>
+            <div class="available">11 Bowls available</div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=600" alt="" />
+            <h3>Beef dumpling in hot and sour soup</h3>
+            <div class="price">$ 2.29</div>
+            <div class="available">16 Bowls available</div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?q=80&w=600" alt="" />
+            <h3>Healthy noodle with spinach leaf</h3>
+            <div class="price">$ 3.29</div>
+            <div class="available">22 Bowls available</div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=600" alt=""/>
+            <h3>Hot spicy fried rice with omelet</h3>
+            <div class="price">$ 3.49</div>
+            <div class="available">13 Bowls available</div>
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?q=80&w=600" alt=""/>
+            <h3>Spicy instant noodle with special omelette</h3>
+            <div class="price">$ 3.59</div>
+            <div class="available">17 Bowls available</div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="right">
+
+        <h2>Orders #34562</h2>
+
+        <div class="order-tabs">
+          <button class="active">Dine In</button>
+          <button>To Go</button>
+          <button>Delivery</button>
+        </div>
+
+        <div class="table-head">
+          <span>Item</span>
+          <span>Qty</span>
+          <span>Price</span>
+        </div>
+
+        <div class="order-item">
+          <div class="item-top">
+            <div class="item-info">
+              <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=600" alt="">
+              <div>
+                <h4>Spicy seasoned ...</h4>
+                <p>$ 2.29</p>
+              </div>
+            </div>
+            <div class="qty">2</div>
+            <div class="price">$ 2.29</div>
+          </div>
+          <div class="note-row">
+            <input type="text" placeholder="Order Note..." />
+            <div class="delete">
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-item">
+          <div class="item-top">
+            <div class="item-info">
+              <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=600" alt="">
+              <div>
+                <h4>Spicy seasoned ...</h4>
+                <p>$ 2.29</p>
+              </div>
+            </div>
+            <div class="qty">1</div>
+            <div class="price">$ 2.29</div>
+          </div>
+          <div class="note-row">
+            <input type="text" placeholder="Order Note..." />
+            <div class="delete">
+              <i class="fa-regular fa-trash-can"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary">
+          <div class="summary-row">
+            <span>Discount</span>
+            <span>$ 0</span>
+          </div>
+          <div class="summary-row">
+            <span>Sub Total</span>
+            <span>$ 21.03</span>
+          </div>
+          <button class="pay-btn">Continue to Payment</button>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="page" id="page-dashboard">
+
+      <div class="dashboard-main">
+
+        <div class="dash-title">
+          <h1>Dashboard</h1>
+          <p>Sunday, 17 May 2026</p>
+        </div>
+
+        <div class="stats-row">
+
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <i class="fa-solid fa-dollar-sign"></i>
+              </div>
+              <div class="stat-change up">
+                +32.4% <i class="fa-solid fa-arrow-up"></i>
+              </div>
+            </div>
+            <div class="stat-value">$10.243</div>
+            <div class="stat-label">Total Revenue</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <i class="fa-solid fa-bookmark"></i>
+              </div>
+              <div class="stat-change down">
+                -12.4% <i class="fa-solid fa-arrow-down"></i>
+              </div>
+            </div>
+            <div class="stat-value">$23.456</div>
+            <div class="stat-label">Total Dish Ordered</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <i class="fa-solid fa-user-group"></i>
+              </div>
+              <div class="stat-change up">
+                +2.4% <i class="fa-solid fa-arrow-up"></i>
+              </div>
+            </div>
+            <div class="stat-value">$1.234</div>
+            <div class="stat-label">Total Customer</div>
+          </div>
+
+        </div>
+
+        <div class="report-card">
+
+          <div class="report-head">
+            <h2>Order Report</h2>
+            <button class="filter-btn">
+              <i class="fa-solid fa-sliders"></i> Filter Order
+            </button>
+          </div>
+
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Menu</th>
+                <th>Total Payment</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="customer-cell">
+                    <div class="customer-avatar" style="background:#ea9f69;">
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    Eren Jaegar
+                  </div>
+                </td>
+                <td>Spicy seasoned seafood noodles</td>
+                <td>$125</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-cell">
+                    <div class="customer-avatar" style="background:#5b8def;">
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    Reiner Braunn
+                  </div>
+                </td>
+                <td>Salted Pasta with mushroom sauce</td>
+                <td>$145</td>
+                <td><span class="status-badge preparing">Preparing</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-cell">
+                    <div class="customer-avatar" style="background:#ea7c8e;">
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    Levi Ackerman
+                  </div>
+                </td>
+                <td>Beef dumpling in hot and sour soup</td>
+                <td>$105</td>
+                <td><span class="status-badge pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-cell">
+                    <div class="customer-avatar" style="background:#50d294;">
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    Historia Reiss
+                  </div>
+                </td>
+                <td>Hot spicy fried rice with omelet</td>
+                <td>$45</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-cell">
+                    <div class="customer-avatar" style="background:#9b7fe5;">
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    Hanji Zoe
+                  </div>
+                </td>
+                <td>Hot spicy fried rice with omelet</td>
+                <td>$245</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="customer-cell">
+                    <div class="customer-avatar" style="background:#7c4dff;">
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    Armin Arlert
+                  </div>
+                </td>
+                <td>Hot spicy fried rice with omelet</td>
+                <td>$435</td>
+                <td><span class="status-badge completed">Completed</span></td>
+              </tr>
+            </tbody>
+          </table>
+
+        </div>
+
+      </div>
+
+      <div class="dash-right">
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Most Order</h3>
+            <select class="panel-select">
+              <option>Today</option>
+              <option>Week</option>
+              <option>Month</option>
+            </select>
+          </div>
+
+          <div class="most-item">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=200" alt="" />
+            <div>
+              <h4>asd</h4>
+              <p>asdas</p>
+            </div>
+          </div>
+
+          <div class="most-item">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=200" alt=""/>
+            <div>
+              <h4>asd</h4>
+              <p>asdas</p>
+            </div>
+          </div>
+
+          <div class="most-item">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=200" alt=""/>
+            <div>
+              <h4>asd</h4>
+              <p>asdas</p>
+            </div>
+          </div>
+
+          <button class="view-all">View All</button>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Most Type of Order</h3>
+            <select class="panel-select">
+              <option>Today</option>
+              <option>Week</option>
+              <option>Month</option>
+            </select>
+          </div>
+
+          <div class="donut-wrap">
+
+            <svg class="donut" viewBox="0 0 42 42">
+              <!-- 3 concentric rings like screenshot -->
+              <circle cx="21" cy="21" r="17" fill="none" stroke="#2d303e" stroke-width="3"/>
+              <circle cx="21" cy="21" r="17" fill="none"
+                stroke="#ea7c8e" stroke-width="3"
+                stroke-dasharray="36 64"
+                stroke-dashoffset="25"
+                pathLength="100"
+                transform="rotate(-90 21 21)"
+                stroke-linecap="round"/>
+
+              <circle cx="21" cy="21" r="13" fill="none" stroke="#2d303e" stroke-width="3"/>
+              <circle cx="21" cy="21" r="13" fill="none"
+                stroke="#ea9f69" stroke-width="3"
+                stroke-dasharray="22 78"
+                stroke-dashoffset="25"
+                pathLength="100"
+                transform="rotate(-90 21 21)"
+                stroke-linecap="round"/>
+
+              <circle cx="21" cy="21" r="9" fill="none" stroke="#2d303e" stroke-width="3"/>
+              <circle cx="21" cy="21" r="9" fill="none"
+                stroke="#5b8def" stroke-width="3"
+                stroke-dasharray="45 55"
+                stroke-dashoffset="25"
+                pathLength="100"
+                transform="rotate(-90 21 21)"
+                stroke-linecap="round"/>
+            </svg>
+
+            <div class="legend">
+
+              <div class="legend-item">
+                <div class="legend-dot" style="background:#ea7c8e;"></div>
+                <div>
+                  <h5>Dine In</h5>
+                  <p>200 customers</p>
+                </div>
+              </div>
+
+              <div class="legend-item">
+                <div class="legend-dot" style="background:#ea9f69;"></div>
+                <div>
+                  <h5>To Go</h5>
+                  <p>122 customers</p>
+                </div>
+              </div>
+
+              <div class="legend-item">
+                <div class="legend-dot" style="background:#5b8def;"></div>
+                <div>
+                  <h5>Dine In</h5>
+                  <p>264 customers</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
